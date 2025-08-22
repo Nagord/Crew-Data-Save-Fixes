@@ -46,7 +46,7 @@ namespace CrewDataSaveFixes
             ClassDataBlock CDB = new ClassDataBlock();
             CDB.TalentPointsAvailable = 0;
             CDB.SurvivalBonusCounter = 0;
-            CDB.Talents = new ObscuredInt[64];
+            CDB.Talents = new ObscuredInt[Mod.GetTalentCount()];
             CDB.PawnInventory = new List<PawnItemDataBlock>();
 
             return CDB;

@@ -1,4 +1,7 @@
 ﻿using PulsarModLoader;
+using HarmonyLib;
+using System.Reflection;
+using System;
 
 namespace CrewDataSaveFixes
 {
@@ -15,6 +18,31 @@ namespace CrewDataSaveFixes
         public override string HarmonyIdentifier()
         {
             return $"{Author}.{Name}";
+        }
+        public Mod()
+        {
+            //Pulls method if the talents mod exists
+            Type type = AccessTools.TypeByName("Talents.Framework.HelperMethods");
+            if (type != null)
+            {
+                MethodInfo method = type.GetMethod("Override63TranspilerPatch");
+                if (method != null)
+                {
+                    TalentCountMethod = method;
+                }
+            }
+        }
+        private static MethodInfo TalentCountMethod = null;
+        internal static int GetTalentCount()
+        {
+            //Checks if the method exists and returns the modded value if so
+            //it is not done via caching a value at the creation of the mod instance to prevent load order dependency
+            if (TalentCountMethod != null)
+            {
+                return (int)TalentCountMethod.Invoke(null, null);
+            }
+            return 64;
+
         }
     }
 }
