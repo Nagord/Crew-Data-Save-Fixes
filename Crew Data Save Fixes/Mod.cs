@@ -19,7 +19,13 @@ namespace CrewDataSaveFixes
         {
             return $"Dragon.CrewDataSaveFixes";
         }
+
         public Mod()
+        {
+            CheckTalentsMod();
+        }
+
+        private static void CheckTalentsMod()
         {
             //Pulls method if the talents mod exists
             Type type = AccessTools.TypeByName("Talents.Framework.HelperMethods");
@@ -32,6 +38,7 @@ namespace CrewDataSaveFixes
                 }
             }
         }
+
         private static MethodInfo TalentCountMethod = null;
         internal static int GetTalentCount()
         {
@@ -42,7 +49,6 @@ namespace CrewDataSaveFixes
                 return (int)TalentCountMethod.Invoke(null, null);
             }
             return 64;
-
         }
     }
 }
