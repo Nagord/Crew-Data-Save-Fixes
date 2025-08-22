@@ -7,17 +7,17 @@ namespace CrewDataSaveFixes
 {
     public class Mod : PulsarMod
     {
-        public override string Version => "1.1.1";
+        public override string Version => MyPluginInfo.PLUGIN_VERSION;
 
-        public override string Author => "Dragon, OnHyex";
+        public override string Author => MyPluginInfo.PLUGIN_AUTHORS;
 
-        public override string Name => "Crew Data Save Fixes";
+        public override string Name => MyPluginInfo.USERS_PLUGIN_NAME;
 
-        public override string LongDescription => "Fixes issues related to class data saving.\nSurvival Bonus Counter is no longer overridden by cached save data.\nTalent Points are cached on player leave.\nLeft over talent points get cached.\nInventory Loadouts get cached on player leave.\nAll of the above get saved, even without players.";
+        public override string LongDescription => MyPluginInfo.PLUGIN_DESCRIPTION;
 
         public override string HarmonyIdentifier()
         {
-            return $"Dragon.CrewDataSaveFixes";
+            return MyPluginInfo.PLUGIN_GUID;
         }
 
         public Mod()

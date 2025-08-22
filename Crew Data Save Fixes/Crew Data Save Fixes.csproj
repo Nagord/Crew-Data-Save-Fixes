@@ -1,15 +1,18 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <TargetFramework>net472</TargetFramework>
+    <LangVersion>latest</LangVersion>
     <OutputType>Library</OutputType>
     <RootNamespace>CrewDataSaveFixes</RootNamespace>
     <AssemblyName>CrewDataSaveFixes</AssemblyName>
     <UseWindowsForms>true</UseWindowsForms>
     <ImportWindowsDesktopTargets>true</ImportWindowsDesktopTargets>
+    <AssemblyTitle>Fixes issues related to class data saving.</AssemblyTitle>
+    <Version>1.1.1</Version>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="PulsarModLoader">
-      <HintPath>..\packages\PulsarModLoader.dll</HintPath>
+      <HintPath>..\..\..\..\..\..\Program Files (x86)\Steam\steamapps\common\PULSARLostColony\PULSAR_LostColony_Data\Managed\PulsarModLoader.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="System.Data.DataSetExtensions" />
@@ -21,6 +24,7 @@
       <PrivateAssets>All</PrivateAssets>
     </PackageReference>
     <PackageReference Include="PulsarLostColony.GameLibs" Version="1.2.7.2" />
+    <PackageReference Include="VCMT.Thunderstore.DocBuilder" Version="0.2.4" />
   </ItemGroup>
   <PropertyGroup />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
