@@ -26,5 +26,6 @@ IF EXIST %25MOD_DIR%25 (
     ECHO Copying DLLs to Mods directory...
     XCOPY /Y /F "$(TargetPath)" %25MOD_DIR%25
 )</PostBuildEvent>
+    <Version>1.1.1</Version>
   </PropertyGroup>
 </Project>

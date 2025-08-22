@@ -7,9 +7,9 @@ namespace CrewDataSaveFixes
 {
     public class Mod : PulsarMod
     {
-        public override string Version => "1.1.0";
+        public override string Version => "1.1.1";
 
-        public override string Author => "Dragon";
+        public override string Author => "Dragon, OnHyex";
 
         public override string Name => "Crew Data Save Fixes";
 
@@ -17,7 +17,7 @@ namespace CrewDataSaveFixes
 
         public override string HarmonyIdentifier()
         {
-            return $"{Author}.{Name}";
+            return $"Dragon.CrewDataSaveFixes";
         }
         public Mod()
         {
