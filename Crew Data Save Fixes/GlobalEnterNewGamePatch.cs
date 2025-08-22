@@ -7,6 +7,8 @@ namespace CrewDataSaveFixes
     {
         static void Postfix()
         {
+            if(!PhotonNetwork.isMasterClient) return;
+
             //Should fix all null ClassDatas.
             Global.InitSaveGameData();
 
