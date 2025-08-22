@@ -16,7 +16,10 @@
     <Reference Include="Microsoft.CSharp" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Lib.Harmony" Version="2.2.2" />
+    <PackageReference Include="Lib.Harmony" Version="2.2.2">
+      <IncludeAssets>compile</IncludeAssets>
+      <PrivateAssets>All</PrivateAssets>
+    </PackageReference>
     <PackageReference Include="PulsarLostColony.GameLibs" Version="1.2.7.2" />
   </ItemGroup>
   <PropertyGroup>
