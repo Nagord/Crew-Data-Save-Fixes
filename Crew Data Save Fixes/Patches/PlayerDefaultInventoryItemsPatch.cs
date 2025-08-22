@@ -1,6 +1,6 @@
 ﻿using HarmonyLib;
 
-namespace CrewDataSaveFixes
+namespace CrewDataSaveFixes.Patches
 {
     [HarmonyPatch(typeof(PLPlayer), "set_AttemptedToMoveDefaultItemsFromLocker")]
     internal class PlayerDefaultInventoryItemsPatch

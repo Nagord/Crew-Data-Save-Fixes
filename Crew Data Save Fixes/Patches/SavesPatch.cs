@@ -8,7 +8,7 @@ using System.Reflection;
 using System.Reflection.Emit;
 using static PulsarModLoader.Patches.HarmonyHelpers;
 
-namespace CrewDataSaveFixes
+namespace CrewDataSaveFixes.Patches
 {
     [HarmonyPatch(typeof(PLSaveGameIO), "SaveToFile")]
     internal class SavesPatch

@@ -1,6 +1,6 @@
 ﻿using HarmonyLib;
 
-namespace CrewDataSaveFixes
+namespace CrewDataSaveFixes.Patches
 {
     [HarmonyPatch(typeof(PLServer), "GetCDBForPlayer")]
     class SurvivalBonusCounterCachePatch

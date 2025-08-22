@@ -1,7 +1,7 @@
 ﻿using HarmonyLib;
 using System.Collections.Generic;
 
-namespace CrewDataSaveFixes
+namespace CrewDataSaveFixes.Patches
 {
     [HarmonyPatch(typeof(PLServer), "RemovePlayer")]
     internal class CacheOnPlayerLeave
