@@ -37,8 +37,7 @@ There are issues where joining players get the health, talents, and inventory lo
 
 ---------------------
 
-## 🔧 Install Instructions - **Install following the normal BepInEx procedure.**
+## 🔧 Install Instructions - **Install following the normal Pulsar modding procedure.**
 
 - Have PulsarModLoader installed
-- Go to \PULSARLostColony\Mods
-- Add the .dll included with this package
+- Drag and drop `[ModName].dll` into `\PULSARLostColony\Mods`
